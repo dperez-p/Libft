@@ -6,7 +6,7 @@
 /*   By: dperez-p <dperez-p@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/04/28 11:19:49 by dperez-p          #+#    #+#             */
-/*   Updated: 2025/05/17 09:10:12 by dperez-p         ###   ########.fr       */
+/*   Updated: 2025/05/17 09:43:56 by dperez-p         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 /* return a pointer to the first occurrence of the substring needle in 
  * the string haystack.*/
-char	*f(const char *big, const char *little, size_t len)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	a;
 	size_t	b;
